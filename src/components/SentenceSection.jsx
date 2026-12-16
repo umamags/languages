@@ -28,7 +28,7 @@ export default function SentenceSection({ sentences, languageId }) {
             <div className="sentence-native">
               <AudioButton
                 text={sentence.native}
-                audioPath={`/audio/${languageId}-${activeCategory}-${idx}.mp3`}
+                audioPath={`${import.meta.env.BASE_URL}audio/${languageId}-${activeCategory}-${idx}.mp3`}
               />
               <div className="sentence-text">{sentence.native}</div>
             </div>
