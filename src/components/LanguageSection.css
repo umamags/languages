@@ -20,6 +20,36 @@ section h2 {
   padding-bottom: 0.75rem;
 }
 
+.section-tabs {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  border-bottom: 2px solid var(--border);
+}
+
+.section-tab {
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+  padding: 0.75rem 1.25rem;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: all 0.3s ease;
+}
+
+.section-tab:hover {
+  color: var(--accent);
+  background-color: rgba(99, 102, 241, 0.05);
+}
+
+.section-tab.active {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
 .loading,
 .error {
   display: flex;
@@ -47,6 +77,11 @@ section h2 {
   section h2 {
     font-size: 1.25rem;
     margin-bottom: 1rem;
+  }
+
+  .section-tab {
+    padding: 0.6rem 0.9rem;
+    font-size: 0.9rem;
   }
 }
 

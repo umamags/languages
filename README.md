@@ -54,7 +54,7 @@ For testing, mock audio files are already created.
 pip install gtts
 
 # Generate real audio
-python generate_audio.py
+python python/generate_audio.py
 # or
 npm run audio
 ```

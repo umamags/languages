@@ -8,7 +8,7 @@
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "audio": "python generate_audio.py"
+    "audio": "python python/generate_audio.py"
   },
   "dependencies": {
     "react": "^19.2.7",

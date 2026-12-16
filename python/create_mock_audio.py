@@ -53,7 +53,7 @@ def create_mock_audio_files():
     print(f"✅ Created {total_files} mock audio files in {AUDIO_DIR}")
     print(f"📝 Note: These are placeholder files. For real audio:")
     print(f"   - Install: pip install gtts")
-    print(f"   - Run: python generate_audio.py")
+    print(f"   - Run: python python/generate_audio.py")
 
 if __name__ == "__main__":
     create_mock_audio_files()

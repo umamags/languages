@@ -82,15 +82,15 @@ All 4 languages with complete data:
 
 #### Audio Generation Scripts
 
-**create_mock_audio.py**
+**python/create_mock_audio.py**
 - Creates placeholder audio files instantly
 - Used for development/testing
 - No internet required
 
-**generate_audio.py**
+**python/generate_audio.py**
 - Generates real audio using Google Text-to-Speech
 - Requires: `pip install gtts`
-- Run: `python generate_audio.py` or `npm run audio`
+- Run: `python python/generate_audio.py` or `npm run audio`
 - Creates consonant + sentence audio files
 - Configurable languages and content
 
@@ -257,11 +257,11 @@ npm run build
 ### Audio Generation
 ```bash
 # Option 1: Mock audio (already created)
-python3 create_mock_audio.py
+python3 python/create_mock_audio.py
 
 # Option 2: Real audio with gTTS
 pip install gtts
-python generate_audio.py
+python python/generate_audio.py
 # or
 npm run audio
 ```
@@ -350,7 +350,7 @@ npm run audio
 The app is fully functional and ready for:
 - ✅ Development with `npm run dev`
 - ✅ Production deployment with `npm run build`
-- ✅ Audio generation with `python generate_audio.py`
+- ✅ Audio generation with `python python/generate_audio.py`
 - ✅ Content extension via JSON files
 - ✅ Styling customization via CSS variables
 
