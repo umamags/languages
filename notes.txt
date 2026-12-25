@@ -1,2 +1,4 @@
-1. Simple version
-2. simpler version
+To Do
+1. Add audio to each character
+2. Bring 3 words for each character. 
+3. Add more sentences to src/input.
